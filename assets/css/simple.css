@@ -10,6 +10,7 @@ header.top nav a:first-child{margin-left:0}
 .hero{background:#f4eff8;padding:56px 0}
 .hero h1{font-size:32px;line-height:1.25;margin:0 0 12px;color:#3b2a5a;max-width:760px}
 .hero p{font-size:18px;max-width:680px;margin:0 0 24px}
+.hero .meta{font-size:15px;color:#666;margin:0 0 8px}
 .btn{display:inline-block;background:#5b2c83;color:#fff;padding:11px 22px;border-radius:4px;text-decoration:none;font-weight:bold}
 .btn.light{background:#fff;color:#3b2a5a}
 .more{margin-left:16px;font-weight:bold}
@@ -29,10 +30,14 @@ section.block .intro{margin:0 0 24px;max-width:680px}
 .photos figcaption{font-size:14px;color:#666;margin-top:6px}
 .note{font-size:14px;color:#666;margin-top:20px}
 .posts{list-style:none;margin:0 0 24px;padding:0;max-width:760px}
-.posts li{border-bottom:1px solid #e6e0ee;padding:16px 0}
-.posts a{font-size:18px;font-weight:bold;text-decoration:none}
-.posts a:hover{text-decoration:underline}
-.posts span{display:block;font-size:14px;color:#666}
+.posts li{border-bottom:1px solid #e6e0ee;padding:18px 0}
+.posts h2{font-size:19px;margin:0 0 4px}
+.posts h2 a{text-decoration:none}
+.posts h2 a:hover{text-decoration:underline}
+.posts span{display:block;font-size:14px;color:#666;margin-bottom:6px}
+.posts p{margin:0}
+.post>*{max-width:760px}
+.post p{font-size:17px}
 footer{background:#3b2a5a;color:#fff;padding:48px 0 28px}
 footer a{color:#fff}
 footer h2{font-size:24px;margin:0 0 6px}

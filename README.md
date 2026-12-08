@@ -10,8 +10,7 @@ Simple static site for Indigo Specialty Products, Rocklea, Queensland (simplifie
 | Path | What it is |
 | --- | --- |
 | `index.html` | Home page: hero, product catalog, gallery, contact footer |
-| `field-notes/index.html` | Up to 5 posts from indigospecialty.com.au/news/, linking to the originals |
-| `field-notes/...` (old posts) | Redirects to the original page on indigospecialty.com.au (noindex) |
+| `field-notes/` | 3 short posts (1-3 sentences each) with a link to the full story on indigospecialty.com.au |
 | `assets/css/simple.css` | All styles |
 | `assets/images/` | Images (JPG with WebP copies) |
 | `404.html` | Not-found page |
