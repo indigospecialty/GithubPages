@@ -1,6 +1,6 @@
-# Indigo Specialty Products – HydroForce
+# Indigo Specialty Products – Aquatic management
 
-Static website for the HydroForce soil surfactant range from Indigo Specialty Products, Rocklea, Queensland. Hosted on GitHub Pages.
+Simple static site for Indigo Specialty Products, Rocklea, Queensland (simplified 8 Dec 2026).
 
 - Live site: https://indigospecialty.github.io/GithubPages/
 - Main website: https://indigospecialty.com.au/
@@ -9,19 +9,12 @@ Static website for the HydroForce soil surfactant range from Indigo Specialty Pr
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | Home page |
-| `field-notes/` | Articles (index and posts) |
-| `assets/css/style.css` | All styles |
+| `index.html` | Home page: hero, product catalog, gallery, contact footer |
+| `field-notes/index.html` | Up to 5 posts from indigospecialty.com.au/news/, linking to the originals |
+| `field-notes/...` (old posts) | Redirects to the original page on indigospecialty.com.au (noindex) |
+| `assets/css/simple.css` | All styles |
 | `assets/images/` | Images (JPG with WebP copies) |
 | `404.html` | Not-found page |
 | `robots.txt`, `sitemap.xml` | Search engine files |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
-## Publishing
-
-1. This folder is the `GithubPages` repository in the `indigospecialty` account, so the site is served at `https://indigospecialty.github.io/GithubPages/`.
-2. In the repository, **Settings → Pages** is set to deploy from the `master` branch, root folder.
-3. If the repository is ever renamed (for example to `indigospecialty.github.io`), update the canonical links, Open Graph URLs, `sitemap.xml`, `robots.txt` and the root links in `404.html` to the new address.
-4. Search engines only read `robots.txt` at the root of a domain, so for this project site submit `sitemap.xml` in Google Search Console instead.
-
-No build step is needed.
+Business details: 3/49 Donaldson Road, Rocklea QLD 4106 · 0491 201 694 · enquiries@indigospecialty.com
